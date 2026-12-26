@@ -2,6 +2,17 @@
 
 An interactive **3D neural command-vault desktop wallpaper & HUD** powered by **HTML5 Canvas**, **SQLite**, **Python**, and an optional **Windows PowerShell loopback bridge** for launching apps and controlling media.
 
+**[Live Browser Demo](https://noface2019.github.io/Halcyon-Second-Brain/)** · **[Quick Start](#quick-start)** · **[SQLite Setup](#setting-up-your-own-second-brain-sqlite--python)**
+
+![Halcyon Second Brain live preview](assets/preview.gif)
+
+<details>
+<summary>Full-resolution desktop screenshot</summary>
+
+![Halcyon Second Brain full desktop HUD](assets/preview.png)
+
+</details>
+
 > Saw this on TikTok? Everything you need to run it—either as an interactive **Wallpaper Engine** background or directly in your **browser**—is in this repo, preloaded with a starter Second Brain dataset so it works immediately.
 
 ---
